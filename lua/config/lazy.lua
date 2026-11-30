@@ -10,8 +10,4 @@ require("lazy").setup("plugins", {
 	install = {
 		colorscheme = { "catppuccin" },
 	},
-	-- automatically check for plugin updates
-	checker = {
-		enabled = true,
-	},
 })

@@ -27,28 +27,20 @@ return {
 			capabilities = require("blink.cmp").get_lsp_capabilities(),
 		})
 
-		local base_on_attach = vim.lsp.config.eslint.on_attach
-
-		vim.lsp.config("eslint", {
-			on_attach = function(client, bufnr)
-				if base_on_attach then
-					base_on_attach(client, bufnr)
-				end
-
-				vim.api.nvim_create_autocmd("BufWritePre", {
-					group = vim.api.nvim_create_augroup("eslint-fix-" .. bufnr, { clear = true }),
-					buffer = bufnr,
-					command = "LspEslintFixAll",
-				})
-			end,
+		vim.lsp.config("clangd", {
+			cmd = {
+				"clangd",
+				"--query-driver=C:/ProgramData/mingw64/mingw64/bin/g++.exe",
+				"--header-insertion=never",
+			},
 		})
 
 		require("mason-lspconfig").setup({
-			ensure_installed = { "ts_ls", "lua_ls", "eslint" },
+			ensure_installed = { "clangd", "lua_ls" },
 		})
 
 		require("mason-tool-installer").setup({
-			ensure_installed = { "stylua", "prettierd" },
+			ensure_installed = { "stylua" },
 		})
 	end,
 }

@@ -4,7 +4,6 @@ return {
 	opts = {
 		preset = "helix",
 		spec = {
-			{ "<leader>c", group = "code" },
 			{ "<leader>f", group = "find" },
 			{ "<leader>g", group = "git" },
 			{ "<leader>h", group = "hunks" },

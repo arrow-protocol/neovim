@@ -56,6 +56,9 @@ return {
 			sources = {
 				explorer = {
 					hidden = true, -- show dotfiles
+					auto_close = true,
+					jump = { close = true },
+					layout = { preset = "default", preview = true },
 				},
 			},
 		},
@@ -150,6 +153,34 @@ return {
 				Snacks.picker.lsp_symbols()
 			end,
 			desc = "Document symbols",
+		},
+		{
+			"<leader>xx",
+			function()
+				Snacks.picker.diagnostics()
+			end,
+			desc = "Diagnostics",
+		},
+		{
+			"<leader>xX",
+			function()
+				Snacks.picker.diagnostics_buffer()
+			end,
+			desc = "Buffer diagnostics",
+		},
+		{
+			"<leader>xQ",
+			function()
+				Snacks.picker.qflist()
+			end,
+			desc = "Quickfix list",
+		},
+		{
+			"<leader>xL",
+			function()
+				Snacks.picker.loclist()
+			end,
+			desc = "Location list",
 		},
 		{
 			"<leader>gg",
