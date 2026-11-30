@@ -59,6 +59,13 @@ diagnostic.config({
 	},
 })
 
+-- Filetypes
+vim.filetype.add({
+	pattern = {
+		[".*%.component%.html"] = "htmlangular",
+	},
+})
+
 -- Clipboard: use system clipboard
 vim.schedule(function()
 	opt.clipboard = "unnamedplus"

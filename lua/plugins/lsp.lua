@@ -27,20 +27,18 @@ return {
 			capabilities = require("blink.cmp").get_lsp_capabilities(),
 		})
 
-		vim.lsp.config("clangd", {
-			cmd = {
-				"clangd",
-				"--query-driver=C:/ProgramData/mingw64/mingw64/bin/g++.exe",
-				"--header-insertion=never",
-			},
+		vim.lsp.config("angularls", {
+			on_attach = function(client)
+				client.server_capabilities.renameProvider = false
+			end,
 		})
 
 		require("mason-lspconfig").setup({
-			ensure_installed = { "clangd", "lua_ls" },
+			ensure_installed = { "angularls", "ts_ls", "lua_ls" },
 		})
 
 		require("mason-tool-installer").setup({
-			ensure_installed = { "stylua" },
+			ensure_installed = { "stylua", "prettierd" },
 		})
 	end,
 }

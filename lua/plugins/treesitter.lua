@@ -8,15 +8,13 @@ return {
 			.install({
 				-- core
 				"lua",
-				"c",
-				"cpp",
 				-- web
 				"html",
 				"css",
 				"scss",
 				"javascript",
 				"typescript",
-				"tsx",
+				"angular",
 				-- data/config
 				"json",
 				"yaml",

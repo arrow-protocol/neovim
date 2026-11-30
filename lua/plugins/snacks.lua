@@ -60,6 +60,10 @@ return {
 					jump = { close = true },
 					layout = { preset = "default", preview = true },
 				},
+				lsp_definitions = { unique_lines = true },
+				lsp_references = { unique_lines = true },
+				lsp_implementations = { unique_lines = true },
+				lsp_type_definitions = { unique_lines = true },
 			},
 		},
 		lazygit = {
