@@ -14,6 +14,7 @@ return {
 				"scss",
 				"javascript",
 				"typescript",
+				"tsx",
 				"angular",
 				"jsdoc",
 				"regex",
