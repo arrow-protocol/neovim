@@ -1,7 +1,6 @@
 return {
 	"saghen/blink.cmp",
 	version = "1.*", -- use a release tag to download the prebuilt fuzzy matcher
-	event = { "InsertEnter", "CmdlineEnter" },
 	opts = {
 		keymap = {
 			preset = "enter",

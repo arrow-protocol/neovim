@@ -45,6 +45,7 @@ diagnostic.config({
 		current_line = true,
 	},
 	severity_sort = true,
+	float = { source = true },
 	signs = {
 		text = {
 			[diagnostic.severity.ERROR] = "\u{f057}",

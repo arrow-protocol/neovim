@@ -14,10 +14,18 @@ return {
 
 			-- Navigation
 			map("n", "]c", function()
-				gitsigns.nav_hunk("next")
+				if vim.wo.diff then
+					vim.cmd.normal({ "]c", bang = true })
+				else
+					gitsigns.nav_hunk("next")
+				end
 			end, "Next hunk")
 			map("n", "[c", function()
-				gitsigns.nav_hunk("prev")
+				if vim.wo.diff then
+					vim.cmd.normal({ "[c", bang = true })
+				else
+					gitsigns.nav_hunk("prev")
+				end
 			end, "Prev hunk")
 
 			-- Actions

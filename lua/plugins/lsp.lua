@@ -4,7 +4,7 @@ return {
 		{ "mason-org/mason.nvim", opts = {} },
 		{
 			"mason-org/mason-lspconfig.nvim",
-			opts = { ensure_installed = { "angularls", "ts_ls", "lua_ls" } },
+			opts = { ensure_installed = { "angularls", "ts_ls", "lua_ls", "eslint" } },
 		},
 		{
 			"WhoIsSethDaniel/mason-tool-installer.nvim",
@@ -12,10 +12,6 @@ return {
 		},
 	},
 	config = function()
-		vim.lsp.config("*", {
-			capabilities = require("blink.cmp").get_lsp_capabilities(),
-		})
-
 		vim.lsp.config("angularls", {
 			on_attach = function(client)
 				client.server_capabilities.renameProvider = false
