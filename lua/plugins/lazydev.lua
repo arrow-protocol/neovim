@@ -3,7 +3,6 @@ return {
 	ft = "lua",
 	opts = {
 		library = {
-			-- load luvit types when vim.uv is used
 			{ path = "${3rd}/luv/library", words = { "vim%.uv" } },
 		},
 	},

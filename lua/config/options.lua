@@ -29,18 +29,17 @@ opt.signcolumn = "yes" -- always show sign column (prevents layout shift)
 opt.scrolloff = 10
 opt.splitright = true -- vertical splits open to the right
 opt.splitbelow = true -- horizontal splits open below
-o.winborder = "rounded"
 
 -- Files
 opt.swapfile = false
 opt.undofile = true
 
 -- Performance
-opt.updatetime = 250 -- faster CursorHold events (used by LSP)
+opt.updatetime = 300 -- faster CursorHold events (used by LSP)
 opt.timeoutlen = 300 -- time to wait for a key sequence
 
 -- Statusline & command bar
-opt.cmdheight = 0
+opt.cmdheight = 1
 
 -- Diagnostics
 diagnostic.config({
@@ -58,6 +57,8 @@ diagnostic.config({
 		},
 	},
 })
+
+vim.keymap.set("n", "<leader>d", diagnostic.open_float, { desc = "Line diagnostics" })
 
 -- Filetypes
 vim.filetype.add({

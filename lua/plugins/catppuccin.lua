@@ -5,9 +5,6 @@ return {
 	priority = 1000,
 	opts = {
 		flavour = "mocha",
-		float = {
-			transparent = true,
-		},
 		auto_integrations = true,
 	},
 }

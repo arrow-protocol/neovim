@@ -3,6 +3,8 @@ return {
 	opts = {
 		current_line_blame = true,
 		current_line_blame_opts = { virt_text = false, delay = 0 },
+		current_line_blame_formatter = "<author> (<author_time:%R>)",
+		current_line_blame_formatter_nc = "Uncommitted",
 		on_attach = function(bufnr)
 			local gitsigns = require("gitsigns")
 
@@ -28,7 +30,7 @@ return {
 			map("n", "<leader>hR", gitsigns.reset_buffer, "Reset buffer")
 
 			map("n", "<leader>hd", function()
-				gitsigns.diffthis("~")
+				gitsigns.diffthis("HEAD")
 			end, "Diff against last commit")
 
 			map("n", "<leader>hb", function()

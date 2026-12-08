@@ -15,6 +15,8 @@ return {
 				"javascript",
 				"typescript",
 				"angular",
+				"jsdoc",
+				"regex",
 				-- data/config
 				"json",
 				"yaml",
