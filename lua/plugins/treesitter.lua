@@ -8,6 +8,8 @@ return {
 			.install({
 				-- core
 				"lua",
+				"c",
+				"cpp",
 				-- web
 				"html",
 				"css",
