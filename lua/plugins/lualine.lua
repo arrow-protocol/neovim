@@ -9,7 +9,7 @@ return {
 			lualine_x = {
 				{
 					function()
-						return vim.trim(vim.b.gitsigns_blame_line or "")
+						return vim.b.gitsigns_blame_line or ""
 					end,
 					color = "Comment",
 				},

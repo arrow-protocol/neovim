@@ -38,9 +38,6 @@ opt.undofile = true
 opt.updatetime = 300 -- faster CursorHold events (used by LSP)
 opt.timeoutlen = 300 -- time to wait for a key sequence
 
--- Statusline & command bar
-opt.cmdheight = 1
-
 -- Diagnostics
 diagnostic.config({
 	virtual_text = {
